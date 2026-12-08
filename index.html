@@ -3,49 +3,56 @@
 <meta name="theme-color" content="#0b6b55"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-192.png">
 <title>المنهج الكامل للإنجليزي</title>
 <style>
-:root{--em:#0b6b55;--em2:#08503f;--cream:#f4efdc;--cream2:#d8cfae;--gold:#b8962e;--ink:#1d2a26;--bad:#b3392f}
+:root{--em:#0b6b55;--em2:#08503f;--emd:#063c2f;--cream:#f7f2e0;--cream2:#e6dcba;--gold:#b8962e;--gold2:#d4b04a;--ink:#1d2a26;--bad:#b3392f}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{margin:0;background:#fff;color:var(--ink);font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,system-ui,sans-serif;font-size:17px;line-height:1.9;padding-bottom:150px}
-header{background:var(--em);color:#fff;padding:14px 16px;position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px}
-header h1{font-size:18px;margin:0;flex:1}header small{opacity:.8;display:block;font-size:12px;line-height:1.3}
-header button{background:transparent;border:0;color:#fff;font-size:22px}
+body{margin:0;background:#f6f1e3;color:var(--ink);font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,system-ui,sans-serif;font-size:17px;line-height:1.9;padding-bottom:165px}
+header{background:linear-gradient(135deg,#0d7a5f 0%,#08503f 100%);color:#fff;padding:14px 16px;position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;border-bottom:2px solid var(--gold);box-shadow:0 4px 18px rgba(6,60,47,.35)}
+header h1{font-size:18px;margin:0;flex:1;letter-spacing:.2px}header small{opacity:.85;display:block;font-size:12px;line-height:1.4;color:var(--cream2)}
+header button{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:#fff;width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center}
 main{padding:14px 14px 0;max-width:640px;margin:auto}
-.card{background:var(--cream);border:2px solid var(--cream2);border-radius:14px;padding:14px;margin:12px 0}
-.say{background:#fff;border:2px solid var(--cream2);border-radius:14px;padding:14px;font-size:18px}
-.w{display:inline;padding:1px 2px;border-radius:5px;transition:background .12s}
-.w.on{background:var(--gold);color:#fff}
-.run{unicode-bidi:isolate}.w.en{color:var(--em);font-weight:700;border-bottom:1px dotted var(--em);cursor:pointer}
-.w.en.on{color:#fff}
-.rule{border-inline-start:5px solid var(--em);background:var(--cream);padding:8px 12px;border-radius:8px;margin:8px 0;font-weight:600}
-.ex{direction:ltr;text-align:left;background:#fff;border:1.5px solid var(--cream2);border-radius:10px;padding:8px 12px;margin:8px 0;font-size:19px;color:var(--em2);font-weight:600}
-.bad,.good{direction:ltr;text-align:left;padding:6px 12px;border-radius:10px;margin:6px 0;font-weight:600}
-.bad{background:#fbeae8;color:var(--bad)}.bad:before{content:"✗  "}.good{background:#e4f3ee;color:var(--em)}.good:before{content:"✓  "}
-.ar{color:#555}.chips{direction:ltr;text-align:left;display:flex;flex-wrap:wrap;gap:6px}.chips span{background:var(--em);color:#fff;border-radius:20px;padding:2px 12px;font-size:15px}
-.order{direction:ltr;display:flex;flex-wrap:wrap;gap:6px}.order div{background:#fff;border:2px solid var(--gold);border-radius:10px;padding:4px 10px;text-align:center;font-weight:700;color:var(--em2)}.order small{display:block;font-weight:400;color:#666;font-size:12px;line-height:1.2}
-h2{color:var(--em);font-size:20px;margin:18px 0 4px;border-bottom:3px solid var(--cream2);padding-bottom:4px}
-.steps{display:flex;gap:6px;overflow:auto;padding:4px 0}.steps button{flex:none;border:2px solid var(--cream2);background:var(--cream);border-radius:20px;padding:2px 12px;font:inherit;font-size:14px}.steps button.cur{background:var(--em);color:#fff;border-color:var(--em)}
-.wcard{display:flex;align-items:center;gap:10px;background:#fff;border:2px solid var(--cream2);border-radius:12px;padding:8px 12px;margin:8px 0}
-.wcard b{direction:ltr;color:var(--em);font-size:19px}.wcard .m{flex:1}.wcard .u{direction:ltr;text-align:left;font-size:14px;color:#555;line-height:1.4}
-.wcard button,.pl button{border:0;background:var(--em);color:#fff;border-radius:50%;width:40px;height:40px;font-size:17px}
-.q{margin:10px 0}.q button.o{display:block;width:100%;text-align:start;font:inherit;background:#fff;border:2px solid var(--cream2);border-radius:10px;padding:6px 12px;margin:5px 0;direction:ltr}
-.o.ok{background:#e4f3ee;border-color:var(--em)}.o.no{background:#fbeae8;border-color:var(--bad)}
-.pl{position:fixed;bottom:0;inset-inline:0;background:var(--em);color:#fff;padding:8px 10px calc(8px + env(safe-area-inset-bottom));z-index:9;box-shadow:0 -4px 14px #0003}
-.pl .row{display:flex;gap:8px;justify-content:center;align-items:center;max-width:640px;margin:auto}
-.pl button{background:#ffffff26;width:44px;height:44px}.pl button.big{background:var(--gold);width:56px;height:56px;font-size:22px}
-.pl button.t{border-radius:20px;width:auto;padding:0 12px;font-size:14px;font-family:inherit}.pl button.on{background:#fff;color:var(--em)}
-.bar{height:6px;background:#ffffff40;border-radius:3px;margin:0 0 8px;overflow:hidden;direction:ltr}.bar i{display:block;height:100%;width:0;background:var(--gold)}
-.nav{display:flex;gap:8px;margin:14px 0}.nav button{flex:1;font:inherit;border:2px solid var(--em);background:#fff;color:var(--em);border-radius:12px;padding:6px}.nav .p{background:var(--em);color:#fff}
-.note{font-size:13px;color:#777;text-align:center;margin:8px 0}
+.card{background:#fffdf5;border:1.5px solid var(--cream2);border-radius:18px;padding:16px;margin:14px 0;box-shadow:0 3px 14px rgba(11,107,85,.08);transition:transform .15s,box-shadow .15s}
+.card[data-l]{cursor:pointer}.card[data-l]:active{transform:scale(.98)}
+.say{background:linear-gradient(180deg,#fbf6e7,#f5eed7);border:2px solid var(--gold);border-radius:18px;padding:16px;font-size:18px;box-shadow:0 4px 16px rgba(184,150,46,.18),inset 0 0 0 1px #fffdf5}
+.w{display:inline;padding:1px 3px;border-radius:6px;transition:background .12s,box-shadow .12s}
+.w.on{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#fff;box-shadow:0 0 10px rgba(184,150,46,.65)}
+.run{unicode-bidi:isolate}.w.en{color:var(--em);font-weight:700;border-bottom:1.5px dotted var(--gold);cursor:pointer}
+.w.en.on{color:#fff;border-bottom-color:transparent}
+.rule{border-inline-start:5px solid var(--gold);background:#f9f4e4;padding:10px 14px;border-radius:12px;margin:10px 0;font-weight:600;box-shadow:0 2px 8px rgba(11,107,85,.06)}
+.ex{direction:ltr;text-align:left;background:#fff;border:1.5px solid var(--cream2);border-inline-start:5px solid var(--em);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:19px;color:var(--em2);font-weight:600;box-shadow:0 2px 8px rgba(11,107,85,.06)}
+.bad,.good{direction:ltr;text-align:left;padding:8px 14px;border-radius:12px;margin:8px 0;font-weight:600}
+.bad{background:#fbeae8;color:var(--bad);border:1px solid #e5b6b1}.bad:before{content:"¹7  "}.good{background:#e4f3ee;color:var(--em);border:1px solid #b3d9cd}.good:before{content:"¹3  "}
+.ar{color:#555}.chips{direction:ltr;text-align:left;display:flex;flex-wrap:wrap;gap:8px}.chips span{background:linear-gradient(180deg,#0d7a5f,var(--em2));color:#fff;border-radius:20px;padding:3px 14px;font-size:15px;box-shadow:0 2px 6px rgba(8,80,63,.3)}
+.order{direction:ltr;display:flex;flex-wrap:wrap;gap:8px}.order div{background:#fffdf5;border:2px solid var(--gold);border-radius:12px;padding:6px 12px;text-align:center;font-weight:700;color:var(--em2);box-shadow:0 2px 6px rgba(184,150,46,.2)}.order small{display:block;font-weight:400;color:#666;font-size:12px;line-height:1.3}
+h2{color:var(--em2);font-size:20px;margin:20px 0 6px;padding-bottom:6px;border-bottom:0}
+h2:after{content:"";display:block;width:64px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--gold),var(--gold2));margin-top:6px}
+.steps{display:flex;gap:8px;overflow:auto;padding:6px 2px}.steps button{flex:none;border:1.5px solid var(--cream2);background:#fffdf5;border-radius:22px;padding:4px 16px;font:inherit;font-size:14px;color:var(--em2);box-shadow:0 1px 4px rgba(11,107,85,.08);cursor:pointer}.steps button.cur{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#fff;border-color:var(--gold);font-weight:700;box-shadow:0 3px 10px rgba(184,150,46,.45)}
+.wcard{display:flex;align-items:center;gap:12px;background:#fffdf5;border:1.5px solid var(--cream2);border-inline-start:5px solid var(--gold);border-radius:16px;padding:10px 14px;margin:10px 0;box-shadow:0 2px 10px rgba(11,107,85,.07)}
+.wcard b{direction:ltr;color:var(--em);font-size:19px}.wcard .m{flex:1}.wcard .u{direction:ltr;text-align:left;font-size:14px;color:#555;line-height:1.5}
+.wcard button{border:0;background:linear-gradient(180deg,#0d7a5f,var(--em2));color:#fff;border-radius:50%;width:44px;height:44px;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 8px rgba(8,80,63,.35);flex:none;cursor:pointer}
+.q{margin:12px 0}.q button.o{display:block;width:100%;text-align:start;font:inherit;background:#fff;border:1.5px solid var(--cream2);border-radius:12px;padding:8px 14px;margin:6px 0;direction:ltr;transition:border-color .15s,background .15s;cursor:pointer}
+.o.ok{background:#e4f3ee;border-color:var(--em);box-shadow:0 0 12px rgba(11,107,85,.3);animation:pop .35s}.o.no{background:#fbeae8;border-color:var(--bad)}
+@keyframes pop{0%{transform:scale(.96)}60%{transform:scale(1.02)}100%{transform:scale(1)}}
+.cele{background:linear-gradient(135deg,#0d7a5f,#08503f);color:#fff;border:2px solid var(--gold);border-radius:18px;padding:18px;text-align:center;font-size:19px;font-weight:700;margin:16px 0;box-shadow:0 0 24px rgba(184,150,46,.55);animation:pop .5s}
+.pl{position:fixed;bottom:0;inset-inline:0;background:linear-gradient(180deg,rgba(8,80,63,.97),rgba(6,60,47,.99));color:#fff;padding:10px 12px calc(10px + env(safe-area-inset-bottom));z-index:9;box-shadow:0 -6px 20px rgba(0,0,0,.35);border-top:2px solid var(--gold)}
+.pl .row{display:flex;gap:10px;justify-content:center;align-items:center;max-width:640px;margin:auto}
+.pl button{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.18);color:#fff;width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.pl button.big{background:linear-gradient(180deg,var(--gold2),var(--gold));width:60px;height:60px;box-shadow:0 4px 14px rgba(184,150,46,.55);border:0}
+.pl button.t{border-radius:22px;width:auto;padding:0 14px;height:40px;font-size:14px;font-family:inherit}.pl button.on{background:#fff;color:var(--em2);font-weight:700}
+.bar{height:7px;background:rgba(255,255,255,.18);border-radius:4px;margin:0 0 10px;overflow:hidden;direction:ltr}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));box-shadow:0 0 8px rgba(212,176,74,.8)}
+.nav{display:flex;gap:10px;margin:16px 0}.nav button{flex:1;font:inherit;border:1.5px solid var(--em);background:#fffdf5;color:var(--em);border-radius:14px;padding:8px;font-weight:600;cursor:pointer}.nav .p{background:linear-gradient(180deg,#0d7a5f,var(--em2));color:#fff;border-color:var(--em2);box-shadow:0 3px 10px rgba(8,80,63,.35)}
+.note{font-size:13px;color:#7a7462;text-align:center;margin:10px 0}
 </style></head><body>
-<header><button id="home" style="font-size:20px">☰</button><div style="flex:1"><h1 id="ht">المنهج الكامل للإنجليزي</h1><small id="hs"></small></div></header>
+<header><button id="home"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg></button><div style="flex:1"><h1 id="ht">المنهج الكامل للإنجليزي</h1><small id="hs"></small></div></header>
 <main id="m"></main>
 <div class="pl"><div class="bar"><i id="pb"></i></div><div class="row">
-<button id="bBack" title="رجوع 5 ثواني">⏪</button><button id="bPlay" class="big">▶</button><button id="bFwd">⏩</button>
+<button id="bBack" title="رجوع 5 ثواني"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M11 6L2.5 12 11 18z"/><path d="M20 6l-8.5 6L20 18z"/></svg></button><button id="bPlay" class="big"><svg viewBox="0 0 24 24" width="28" height="28" fill="#063c2f"><path d="M8 5v14l11-7z"/></svg></button><button id="bFwd"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M4 6l8.5 6L4 18z"/><path d="M13 6l8.5 6L13 18z"/></svg></button>
 <button id="bRep" class="t">إعادة</button><button id="bSpd" class="t">1×</button><button id="bAuto" class="t">تلقائي</button></div></div>
-<script src="lesson1.js"></script><script src="lesson2.js"></script><script src="lesson3.js"></script><script src="lesson4.js"></script><script src="lesson5.js"></script><script src="gen.js"></script><script src="lesson6.js"></script><script src="lesson7.js"></script>
+<script src="lesson1.js"></script><script src="lesson2.js"></script><script src="lesson3.js"></script><script src="lesson4.js"></script><script src="lesson5.js"></script><script src="gen.js"></script><script src="lesson6.js"></script><script src="lesson7.js"></script><script src="lesson8.js"></script>
 <script>
 let L=window.LESSONS[1];let cur=0,audio=new Audio(),speed=1,auto=false,words=[],timer=null,synthMode=false,startT=0,estDur=0,playing=false;
 const $=s=>document.querySelector(s);
+const IC={play:'<svg viewBox="0 0 24 24" width="28" height="28" fill="#063c2f"><path d="M8 5v14l11-7z"/></svg>',pause:'<svg viewBox="0 0 24 24" width="28" height="28" fill="#063c2f"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>',spk:'<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3z"/><path d="M16.2 8.8a4.5 4.5 0 010 6.4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M18.6 6.4a8 8 0 010 11.2" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>'};
+
 const aud=(n)=>`audio/${n}.mp3`;
 function esc(s){return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
 function sayHTML(t){let i=0;return t.split('\n').map(line=>{let out=[],run=[];const flush=()=>{if(run.length){out.push('<span class="run" dir="ltr">'+run.join(' ')+'</span>');run=[]}};
@@ -67,11 +74,11 @@ function render(){const s=L.steps[cur];stop();
  $('#pv').onclick=()=>{if(cur>0){cur--;render()}};$('#nx').onclick=()=>{if(cur<L.steps.length-1){cur++;render();if(auto)play()}else showWords()};
  $('#pb').style.width='0';setPlayIcon();}
 function setupSayTaps(){document.querySelectorAll('#say .w.en').forEach(e=>e.onclick=ev=>{ev.stopPropagation();speakWord(e.dataset.en)})}
-function showWords(){stop();$('#m').innerHTML=`<div class="steps"><button data-s="0">الدرس</button><button class="cur">الكلمات</button><button data-s="q">اختبار</button></div><h2>كلمات الدرس · ${L.words.length}</h2>`+L.words.map(w=>`<div class="wcard"><button data-w="${w.id||w.en}">🔊</button><div class="m"><b>${w.en}</b> · ${w.ar}<div class="u">${w.use}</div></div></div>`).join('')+`<div class="note">النطق بصوت مينا (Leda) لما تنزل ملفات الصوت، وإلا بصوت الجهاز.</div>`;
+function showWords(){stop();$('#m').innerHTML=`<div class="steps"><button data-s="0">الدرس</button><button class="cur">الكلمات</button><button data-s="q">اختبار</button></div><h2>كلمات الدرس · ${L.words.length}</h2>`+L.words.map(w=>`<div class="wcard"><button data-w="${w.id||w.en}">${IC.spk}</button><div class="m"><b>${w.en}</b> · ${w.ar}<div class="u">${w.use}</div></div></div>`).join('')+`<div class="note">النطق بصوت مينا (Leda) لما تنزل ملفات الصوت، وإلا بصوت الجهاز.</div>`;
  document.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>speakWord(b.dataset.w,true));
  document.querySelectorAll('.steps button').forEach(b=>b.onclick=()=>{const v=b.dataset.s;if(v=='q')showQuiz();else{cur=0;render()}})}
 function showQuiz(){stop();$('#m').innerHTML=`<div class="steps"><button data-s="0">الدرس</button><button data-s="w">الكلمات</button><button class="cur">اختبار</button></div><h2>اختبار سريع</h2>`+L.quiz.map((q,i)=>`<div class="card q"><b>${i+1}) ${q.q}</b>${q.o.map((o,j)=>`<button class="o" data-q="${i}" data-j="${j}">${o}</button>`).join('')}<div class="why"></div></div>`).join('');
- document.querySelectorAll('.o').forEach(b=>b.onclick=()=>{const q=L.quiz[+b.dataset.q],j=+b.dataset.j,card=b.closest('.q');card.querySelectorAll('.o').forEach(x=>x.disabled=true);b.classList.add(j==q.a?'ok':'no');if(j!=q.a)card.querySelectorAll('.o')[q.a].classList.add('ok');card.querySelector('.why').textContent=(j==q.a?'🎉 صح! ':'مش هيك. ')+q.why});
+ document.querySelectorAll('.o').forEach(b=>b.onclick=()=>{const q=L.quiz[+b.dataset.q],j=+b.dataset.j,card=b.closest('.q');card.querySelectorAll('.o').forEach(x=>x.disabled=true);b.classList.add(j==q.a?'ok':'no');if(j!=q.a)card.querySelectorAll('.o')[q.a].classList.add('ok');card.querySelector('.why').textContent=(j==q.a?'🎉 صح! ':'مش هيك. ')+q.why;card.dataset.done=1;if(j==q.a)card.dataset.ok=1;const qs=[...document.querySelectorAll('.q')];if(qs.every(c=>c.dataset.done)&&!document.querySelector('.cele')){const all=qs.every(c=>c.dataset.ok);const d=document.createElement('div');d.className='cele';d.textContent=all?'🎉 مبروك! علامة كاملة 🏆':'خلصت الاختبار — راجع الأخطاء فوق وحاول من جديد 💪';$('#m').appendChild(d);d.scrollIntoView({block:'center',behavior:'smooth'})}});
  document.querySelectorAll('.steps button[data-s]').forEach(b=>b.onclick=()=>{b.dataset.s=='w'?showWords():(cur=0,render())})}
 function speakWord(w,full){const ww=L.words.find(x=>x.en==w||x.id==w);const a=new Audio(aud('w_'+(ww&&ww.id?ww.id:w)));a.onerror=()=>synth(w,'en-US',0.85);a.play().catch(()=>{});
  if(ww&&!full){toast(`${ww.en} = ${ww.ar}`)}}
@@ -82,7 +89,7 @@ function hl(frac){const n=words.length;const tot=words.reduce((a,w)=>a+w.textCon
 function tick(){let f;if(synthMode){f=Math.min(1,(performance.now()-startT)/1000/(estDur/speed))}else f=audio.duration?audio.currentTime/audio.duration:0;
  $('#pb').style.width=(f*100)+'%';hl(f)}
 function stop(){playing=false;clearInterval(timer);try{audio.pause();speechSynthesis.cancel()}catch(e){}setPlayIcon();words.forEach(w=>w.classList.remove('on'))}
-function setPlayIcon(){$('#bPlay').textContent=playing?'⏸':'▶'}
+function setPlayIcon(){$('#bPlay').innerHTML=playing?IC.pause:IC.play}
 function play(){const s=L.steps[cur];if(!s)return;playing=true;setPlayIcon();synthMode=false;audio=new Audio(aud('l'+L.id+'_'+s.id));audio.playbackRate=speed;
  audio.onended=()=>{finish()};
  audio.onerror=()=>{startSynth(s)};
