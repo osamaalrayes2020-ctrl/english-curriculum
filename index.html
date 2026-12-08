@@ -1,6 +1,6 @@
 <!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0b6b55"><link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b6b55"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-192.png">
 <title>المنهج الكامل للإنجليزي</title>
 <style>
 :root{--em:#0b6b55;--em2:#08503f;--cream:#f4efdc;--cream2:#d8cfae;--gold:#b8962e;--ink:#1d2a26;--bad:#b3392f}
@@ -37,14 +37,14 @@ h2{color:var(--em);font-size:20px;margin:18px 0 4px;border-bottom:3px solid var(
 .nav{display:flex;gap:8px;margin:14px 0}.nav button{flex:1;font:inherit;border:2px solid var(--em);background:#fff;color:var(--em);border-radius:12px;padding:6px}.nav .p{background:var(--em);color:#fff}
 .note{font-size:13px;color:#777;text-align:center;margin:8px 0}
 </style></head><body>
-<header><div style="flex:1"><h1 id="ht">المنهج الكامل للإنجليزي</h1><small id="hs"></small></div></header>
+<header><button id="home" style="font-size:20px">☰</button><div style="flex:1"><h1 id="ht">المنهج الكامل للإنجليزي</h1><small id="hs"></small></div></header>
 <main id="m"></main>
 <div class="pl"><div class="bar"><i id="pb"></i></div><div class="row">
 <button id="bBack" title="رجوع 5 ثواني">⏪</button><button id="bPlay" class="big">▶</button><button id="bFwd">⏩</button>
 <button id="bRep" class="t">إعادة</button><button id="bSpd" class="t">1×</button><button id="bAuto" class="t">تلقائي</button></div></div>
-<script src="lesson1.js"></script>
+<script src="lesson1.js"></script><script src="lesson2.js"></script>
 <script>
-const L=window.LESSONS[1];let cur=0,audio=new Audio(),speed=1,auto=false,words=[],timer=null,synthMode=false,startT=0,estDur=0,playing=false;
+let L=window.LESSONS[1];let cur=0,audio=new Audio(),speed=1,auto=false,words=[],timer=null,synthMode=false,startT=0,estDur=0,playing=false;
 const $=s=>document.querySelector(s);
 const aud=(n)=>`audio/${n}.mp3`;
 function esc(s){return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
@@ -54,6 +54,7 @@ function blocks(b){return b.map(([k,v])=>{
  if(k=='order')return `<div class="order">${v.split(';').map(x=>{const[a,c]=x.split('|');return `<div>${a}<small>${c}</small></div>`}).join('')}</div>`;
  if(k=='chips')return `<div class="chips">${v.split(', ').map(x=>`<span>${x}</span>`).join('')}</div>`;
  if(k=='ex'){return `<div class="ex">${v}</div>`}return `<div class="${k}">${v}</div>`}).join('')}
+function showHome(){stop();words=[];$('#hs').textContent='اختر الدرس';$('#m').innerHTML='<h2>القواعد من الصفر</h2>'+Object.values(window.LESSONS).map(l=>`<div class="card" data-l="${l.id}" style="cursor:pointer"><b>${l.sec}</b> ${l.title}<div class="note" style="text-align:start">${l.steps.length} خطوات · ${l.words.length} كلمة · اختبار</div></div>`).join('');document.querySelectorAll('[data-l]').forEach(c=>c.onclick=()=>{L=window.LESSONS[c.dataset.l];cur=0;location.hash='l'+L.id;render()})}
 function render(){const s=L.steps[cur];stop();
  $('#hs').textContent=`القسم ${L.sec} — ${L.title}`;
  $('#m').innerHTML=`<div class="steps">${L.steps.map((x,i)=>`<button class="${i==cur?'cur':''}" data-s="${i}">${i+1}</button>`).join('')}<button data-s="w">الكلمات</button><button data-s="q">اختبار</button></div>
@@ -82,7 +83,7 @@ function tick(){let f;if(synthMode){f=Math.min(1,(performance.now()-startT)/1000
  $('#pb').style.width=(f*100)+'%';hl(f)}
 function stop(){playing=false;clearInterval(timer);try{audio.pause();speechSynthesis.cancel()}catch(e){}setPlayIcon();words.forEach(w=>w.classList.remove('on'))}
 function setPlayIcon(){$('#bPlay').textContent=playing?'⏸':'▶'}
-function play(){const s=L.steps[cur];if(!s)return;playing=true;setPlayIcon();synthMode=false;audio=new Audio(aud('l1_'+s.id));audio.playbackRate=speed;
+function play(){const s=L.steps[cur];if(!s)return;playing=true;setPlayIcon();synthMode=false;audio=new Audio(aud('l'+L.id+'_'+s.id));audio.playbackRate=speed;
  audio.onended=()=>{finish()};
  audio.onerror=()=>{startSynth(s)};
  audio.play().then(()=>{clearInterval(timer);timer=setInterval(tick,80)}).catch(()=>{});}
@@ -93,7 +94,7 @@ $('#bBack').onclick=()=>{if(!synthMode&&audio.src){audio.currentTime=Math.max(0,
 $('#bFwd').onclick=()=>{if(!synthMode&&audio.src){audio.currentTime=Math.min(audio.duration||0,audio.currentTime+5)}};
 $('#bRep').onclick=()=>{stop();play()};
 $('#bSpd').onclick=()=>{const l=[0.75,1,1.25,1.5];speed=l[(l.indexOf(speed)+1)%l.length];$('#bSpd').textContent=speed+'×';audio.playbackRate=speed};
-$('#bAuto').onclick=()=>{auto=!auto;$('#bAuto').classList.toggle('on',auto)};
-render();if(location.hash.startsWith("#hl="))hl(+location.hash.slice(4));
+$('#home').onclick=showHome;$('#bAuto').onclick=()=>{auto=!auto;$('#bAuto').classList.toggle('on',auto)};
+const mh=location.hash.match(/^#l(\d+)/);if(mh&&window.LESSONS[mh[1]]){L=window.LESSONS[mh[1]];render()}else if(location.hash.startsWith("#hl=")){render()}else showHome();if(location.hash.startsWith("#hl="))hl(+location.hash.slice(4));
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script></body></html>
