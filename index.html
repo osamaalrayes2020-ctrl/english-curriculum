@@ -1,0 +1,99 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b6b55"><link rel="manifest" href="manifest.json">
+<title>المنهج الكامل للإنجليزي</title>
+<style>
+:root{--em:#0b6b55;--em2:#08503f;--cream:#f4efdc;--cream2:#d8cfae;--gold:#b8962e;--ink:#1d2a26;--bad:#b3392f}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#fff;color:var(--ink);font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,system-ui,sans-serif;font-size:17px;line-height:1.9;padding-bottom:150px}
+header{background:var(--em);color:#fff;padding:14px 16px;position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px}
+header h1{font-size:18px;margin:0;flex:1}header small{opacity:.8;display:block;font-size:12px;line-height:1.3}
+header button{background:transparent;border:0;color:#fff;font-size:22px}
+main{padding:14px 14px 0;max-width:640px;margin:auto}
+.card{background:var(--cream);border:2px solid var(--cream2);border-radius:14px;padding:14px;margin:12px 0}
+.say{background:#fff;border:2px solid var(--cream2);border-radius:14px;padding:14px;font-size:18px}
+.w{display:inline;padding:1px 2px;border-radius:5px;transition:background .12s}
+.w.on{background:var(--gold);color:#fff}
+.run{unicode-bidi:isolate}.w.en{color:var(--em);font-weight:700;border-bottom:1px dotted var(--em);cursor:pointer}
+.w.en.on{color:#fff}
+.rule{border-inline-start:5px solid var(--em);background:var(--cream);padding:8px 12px;border-radius:8px;margin:8px 0;font-weight:600}
+.ex{direction:ltr;text-align:left;background:#fff;border:1.5px solid var(--cream2);border-radius:10px;padding:8px 12px;margin:8px 0;font-size:19px;color:var(--em2);font-weight:600}
+.bad,.good{direction:ltr;text-align:left;padding:6px 12px;border-radius:10px;margin:6px 0;font-weight:600}
+.bad{background:#fbeae8;color:var(--bad)}.bad:before{content:"✗  "}.good{background:#e4f3ee;color:var(--em)}.good:before{content:"✓  "}
+.ar{color:#555}.chips{direction:ltr;text-align:left;display:flex;flex-wrap:wrap;gap:6px}.chips span{background:var(--em);color:#fff;border-radius:20px;padding:2px 12px;font-size:15px}
+.order{direction:ltr;display:flex;flex-wrap:wrap;gap:6px}.order div{background:#fff;border:2px solid var(--gold);border-radius:10px;padding:4px 10px;text-align:center;font-weight:700;color:var(--em2)}.order small{display:block;font-weight:400;color:#666;font-size:12px;line-height:1.2}
+h2{color:var(--em);font-size:20px;margin:18px 0 4px;border-bottom:3px solid var(--cream2);padding-bottom:4px}
+.steps{display:flex;gap:6px;overflow:auto;padding:4px 0}.steps button{flex:none;border:2px solid var(--cream2);background:var(--cream);border-radius:20px;padding:2px 12px;font:inherit;font-size:14px}.steps button.cur{background:var(--em);color:#fff;border-color:var(--em)}
+.wcard{display:flex;align-items:center;gap:10px;background:#fff;border:2px solid var(--cream2);border-radius:12px;padding:8px 12px;margin:8px 0}
+.wcard b{direction:ltr;color:var(--em);font-size:19px}.wcard .m{flex:1}.wcard .u{direction:ltr;text-align:left;font-size:14px;color:#555;line-height:1.4}
+.wcard button,.pl button{border:0;background:var(--em);color:#fff;border-radius:50%;width:40px;height:40px;font-size:17px}
+.q{margin:10px 0}.q button.o{display:block;width:100%;text-align:start;font:inherit;background:#fff;border:2px solid var(--cream2);border-radius:10px;padding:6px 12px;margin:5px 0;direction:ltr}
+.o.ok{background:#e4f3ee;border-color:var(--em)}.o.no{background:#fbeae8;border-color:var(--bad)}
+.pl{position:fixed;bottom:0;inset-inline:0;background:var(--em);color:#fff;padding:8px 10px calc(8px + env(safe-area-inset-bottom));z-index:9;box-shadow:0 -4px 14px #0003}
+.pl .row{display:flex;gap:8px;justify-content:center;align-items:center;max-width:640px;margin:auto}
+.pl button{background:#ffffff26;width:44px;height:44px}.pl button.big{background:var(--gold);width:56px;height:56px;font-size:22px}
+.pl button.t{border-radius:20px;width:auto;padding:0 12px;font-size:14px;font-family:inherit}.pl button.on{background:#fff;color:var(--em)}
+.bar{height:6px;background:#ffffff40;border-radius:3px;margin:0 0 8px;overflow:hidden;direction:ltr}.bar i{display:block;height:100%;width:0;background:var(--gold)}
+.nav{display:flex;gap:8px;margin:14px 0}.nav button{flex:1;font:inherit;border:2px solid var(--em);background:#fff;color:var(--em);border-radius:12px;padding:6px}.nav .p{background:var(--em);color:#fff}
+.note{font-size:13px;color:#777;text-align:center;margin:8px 0}
+</style></head><body>
+<header><div style="flex:1"><h1 id="ht">المنهج الكامل للإنجليزي</h1><small id="hs"></small></div></header>
+<main id="m"></main>
+<div class="pl"><div class="bar"><i id="pb"></i></div><div class="row">
+<button id="bBack" title="رجوع 5 ثواني">⏪</button><button id="bPlay" class="big">▶</button><button id="bFwd">⏩</button>
+<button id="bRep" class="t">إعادة</button><button id="bSpd" class="t">1×</button><button id="bAuto" class="t">تلقائي</button></div></div>
+<script src="lesson1.js"></script>
+<script>
+const L=window.LESSONS[1];let cur=0,audio=new Audio(),speed=1,auto=false,words=[],timer=null,synthMode=false,startT=0,estDur=0,playing=false;
+const $=s=>document.querySelector(s);
+const aud=(n)=>`audio/${n}.mp3`;
+function esc(s){return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
+function sayHTML(t){let i=0,out=[],run=[];const flush=()=>{if(run.length){out.push('<span class="run" dir="ltr">'+run.join(' ')+'</span>');run=[]}};
+ t.split(/\s+/).forEach(w=>{const en=/[A-Za-z]/.test(w);const sp=`<span class="w${en?' en':''}" data-i="${i++}" ${en?`data-en="${w.replace(/[^A-Za-z']/g,'').toLowerCase()}"`:''}>${esc(w)}</span>`;if(en)run.push(sp);else{flush();out.push(sp)}});flush();return out.join(' ')}
+function blocks(b){return b.map(([k,v])=>{
+ if(k=='order')return `<div class="order">${v.split(';').map(x=>{const[a,c]=x.split('|');return `<div>${a}<small>${c}</small></div>`}).join('')}</div>`;
+ if(k=='chips')return `<div class="chips">${v.split(', ').map(x=>`<span>${x}</span>`).join('')}</div>`;
+ if(k=='ex'){return `<div class="ex">${v}</div>`}return `<div class="${k}">${v}</div>`}).join('')}
+function render(){const s=L.steps[cur];stop();
+ $('#hs').textContent=`القسم ${L.sec} — ${L.title}`;
+ $('#m').innerHTML=`<div class="steps">${L.steps.map((x,i)=>`<button class="${i==cur?'cur':''}" data-s="${i}">${i+1}</button>`).join('')}<button data-s="w">الكلمات</button><button data-s="q">اختبار</button></div>
+ <h2>${L.sec} ${L.title} · خطوة ${cur+1} من ${L.steps.length}</h2><div class="say" id="say">${sayHTML(s.say)}</div>
+ <div class="card">${blocks(s.board)}</div>
+ <div class="note">اضغط على أي كلمة إنجليزية بالأخضر لتسمع نطقها ومعناها</div>
+ <div class="nav"><button id="pv">→ السابق</button><button id="nx" class="p">التالي ←</button></div>`;
+ words=[...document.querySelectorAll('#say .w')];setupSayTaps();
+ document.querySelectorAll('.steps button').forEach(b=>b.onclick=()=>{const v=b.dataset.s;if(v=='w')return showWords();if(v=='q')return showQuiz();cur=+v;render()});
+ $('#pv').onclick=()=>{if(cur>0){cur--;render()}};$('#nx').onclick=()=>{if(cur<L.steps.length-1){cur++;render();if(auto)play()}else showWords()};
+ $('#pb').style.width='0';setPlayIcon();}
+function setupSayTaps(){document.querySelectorAll('#say .w.en').forEach(e=>e.onclick=ev=>{ev.stopPropagation();speakWord(e.dataset.en)})}
+function showWords(){stop();$('#m').innerHTML=`<div class="steps"><button data-s="0">الدرس</button><button class="cur">الكلمات</button><button data-s="q">اختبار</button></div><h2>كلمات الدرس · ${L.words.length}</h2>`+L.words.map(w=>`<div class="wcard"><button data-w="${w.en}">🔊</button><div class="m"><b>${w.en}</b> · ${w.ar}<div class="u">${w.use}</div></div></div>`).join('')+`<div class="note">النطق بصوت مينا (Leda) لما تنزل ملفات الصوت، وإلا بصوت الجهاز.</div>`;
+ document.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>speakWord(b.dataset.w,true));
+ document.querySelectorAll('.steps button').forEach(b=>b.onclick=()=>{const v=b.dataset.s;if(v=='q')showQuiz();else{cur=0;render()}})}
+function showQuiz(){stop();$('#m').innerHTML=`<div class="steps"><button data-s="0">الدرس</button><button data-s="w">الكلمات</button><button class="cur">اختبار</button></div><h2>اختبار سريع</h2>`+L.quiz.map((q,i)=>`<div class="card q"><b>${i+1}) ${q.q}</b>${q.o.map((o,j)=>`<button class="o" data-q="${i}" data-j="${j}">${o}</button>`).join('')}<div class="why"></div></div>`).join('');
+ document.querySelectorAll('.o').forEach(b=>b.onclick=()=>{const q=L.quiz[+b.dataset.q],j=+b.dataset.j,card=b.closest('.q');card.querySelectorAll('.o').forEach(x=>x.disabled=true);b.classList.add(j==q.a?'ok':'no');if(j!=q.a)card.querySelectorAll('.o')[q.a].classList.add('ok');card.querySelector('.why').textContent=(j==q.a?'🎉 صح! ':'مش هيك. ')+q.why});
+ document.querySelectorAll('.steps button[data-s]').forEach(b=>b.onclick=()=>{b.dataset.s=='w'?showWords():(cur=0,render())})}
+function speakWord(w,full){const ww=L.words.find(x=>x.en==w);const a=new Audio(aud('w_'+w));a.onerror=()=>synth(w,'en-US',0.85);a.play().catch(()=>{});
+ if(ww&&!full){toast(`${ww.en} = ${ww.ar}`)}}
+function toast(t){let d=$('#toast');if(!d){d=document.createElement('div');d.id='toast';d.style.cssText='position:fixed;top:70px;inset-inline:20px;background:#08503f;color:#fff;padding:8px 14px;border-radius:12px;z-index:20;text-align:center;direction:ltr';document.body.appendChild(d)}d.textContent=t;d.style.display='block';clearTimeout(d.t);d.t=setTimeout(()=>d.style.display='none',2500)}
+function synth(t,lang,rate){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=lang;u.rate=rate||1;speechSynthesis.speak(u)}catch(e){}}
+function hl(frac){const n=words.length;const tot=words.reduce((a,w)=>a+w.textContent.length+2,0);let acc=0,idx=n-1;const target=frac*tot;for(let i=0;i<n;i++){acc+=words[i].textContent.length+2;if(acc>=target){idx=i;break}}
+ words.forEach((w,i)=>w.classList.toggle('on',i==idx));if(words[idx]){const r=words[idx].getBoundingClientRect();if(r.bottom>innerHeight-170||r.top<80)words[idx].scrollIntoView({block:'center',behavior:'smooth'})}}
+function tick(){let f;if(synthMode){f=Math.min(1,(performance.now()-startT)/1000/(estDur/speed))}else f=audio.duration?audio.currentTime/audio.duration:0;
+ $('#pb').style.width=(f*100)+'%';hl(f)}
+function stop(){playing=false;clearInterval(timer);try{audio.pause();speechSynthesis.cancel()}catch(e){}setPlayIcon();words.forEach(w=>w.classList.remove('on'))}
+function setPlayIcon(){$('#bPlay').textContent=playing?'⏸':'▶'}
+function play(){const s=L.steps[cur];if(!s)return;playing=true;setPlayIcon();synthMode=false;audio=new Audio(aud('l1_'+s.id));audio.playbackRate=speed;
+ audio.onended=()=>{finish()};
+ audio.onerror=()=>{startSynth(s)};
+ audio.play().then(()=>{clearInterval(timer);timer=setInterval(tick,80)}).catch(()=>{});}
+function startSynth(s){synthMode=true;estDur=s.say.length/13;startT=performance.now();try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(s.say);u.lang='ar-SA';u.rate=speed;u.onend=finish;speechSynthesis.speak(u)}catch(e){}clearInterval(timer);timer=setInterval(tick,80)}
+function finish(){clearInterval(timer);playing=false;setPlayIcon();$('#pb').style.width='100%';words.forEach(w=>w.classList.remove('on'));if(auto&&cur<L.steps.length-1){cur++;render();play()}}
+$('#bPlay').onclick=()=>{if(playing){if(synthMode){stop()}else{audio.pause();playing=false;clearInterval(timer);setPlayIcon()}}else{if(!synthMode&&audio.src&&audio.currentTime>0&&audio.currentTime<audio.duration&&!audio.ended){audio.play();playing=true;setPlayIcon();timer=setInterval(tick,80)}else play()}};
+$('#bBack').onclick=()=>{if(!synthMode&&audio.src){audio.currentTime=Math.max(0,audio.currentTime-5)}};
+$('#bFwd').onclick=()=>{if(!synthMode&&audio.src){audio.currentTime=Math.min(audio.duration||0,audio.currentTime+5)}};
+$('#bRep').onclick=()=>{stop();play()};
+$('#bSpd').onclick=()=>{const l=[0.75,1,1.25,1.5];speed=l[(l.indexOf(speed)+1)%l.length];$('#bSpd').textContent=speed+'×';audio.playbackRate=speed};
+$('#bAuto').onclick=()=>{auto=!auto;$('#bAuto').classList.toggle('on',auto)};
+render();if(location.hash.startsWith("#hl="))hl(+location.hash.slice(4));
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script></body></html>
