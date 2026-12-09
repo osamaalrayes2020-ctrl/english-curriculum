@@ -1,0 +1,52 @@
+makeLesson({id:46,sec:"A2 · كلمات",title:"كلمات A2: حروف الجر والضمائر",en:"A2 Prepositions + Pronouns",
+groups:[
+["A2 حروف الجر","حروف جر A2 المهمة.",[
+ ["against","ضد / مقابل","They played against a strong team."],
+ ["along","على طول / بمحاذاة","We walked along the beach."],
+ ["among","بين / وسط","She sat among her friends."],
+ ["beyond","ورا / خلف","The house is beyond the hill."],
+ ["down","لتحت / نازل","He ran down the stairs."],
+ ["during","خلال / أثناء","He slept during the movie."],
+ ["next to","بجانب / جنب","Sit next to me."],
+ ["opposite","مقابل / قبالة","The bank is opposite the post office."],
+ ["out of","برا / من خارج","He ran out of the room."],
+ ["outside","برا / في الخارج","The kids are playing outside."],
+ ["plus","زائد / إضافة إلى","Two plus two equals four."],
+ ["since","منذ / من وقت","I have lived here since 2010."],
+ ["till","لحد / حتى","Wait here till I come back."],
+ ["toward","باتجاه / نحو","She walked toward the door."],
+ ["upon","على / فوق","He placed the book upon the table."],
+ ["within","ضمن / داخل","Finish the work within an hour."],
+ ["without","بدون / من دون","I cannot live without coffee."]
+]],
+["A2 ضمائر وأدوات إشارة","ضمائر A2 وأدوات الإشارة.",[
+ ["another","واحد تاني / آخر","Can I have another cup of tea?"],
+ ["herself","نفسها (بنت)","She made the cake herself."],
+ ["himself","نفسه (ولد)","He fixed the car himself."],
+ ["itself","نفسه (غير عاقل)","The door opened by itself."],
+ ["myself","نفسي (أنا)","I taught myself English."],
+ ["no one","لا أحد / محداش","No one answered the phone."],
+ ["nobody","محداش / لا أحد","Nobody knows the answer."],
+ ["one","الواحد / أحد","One should be polite."],
+ ["other","آخر / غير","The other students went home."],
+ ["ourselves","أنفسنا (إحنا)","We built the house ourselves."],
+ ["own","خاص / ملك","I have my own room."],
+ ["second","الثاني","This is my second visit."],
+ ["several","عدة / كم واحد","I visited several countries."],
+ ["somebody","حد ما / أحدهم","Somebody stole my bike."],
+ ["such","هيك / مثل هذا","I never heard such a story."],
+ ["theirs","حقهم / بتاعتهم","The house is theirs."],
+ ["themselves","أنفسهم","They did the work themselves."],
+ ["whom","الذي/التي (مفعول)","The man whom I met was kind."]
+]]
+],
+pick:[
+ ["among","بين / وسط","نفسي (أنا)","برا / في الخارج"],
+ ["opposite","مقابل / قبالة","على / فوق","حد ما / أحدهم"],
+ ["till","لحد / حتى","باتجاه / نحو","على / فوق"],
+ ["another","واحد تاني / آخر","عدة / كم واحد","نفسه (ولد)"],
+ ["no one","لا أحد / محداش","حد ما / أحدهم","أنفسهم"],
+ ["own","خاص / ملك","واحد تاني / آخر","مقابل / قبالة"],
+ ["somebody","حد ما / أحدهم","محداش / لا أحد","عدة / كم واحد"],
+ ["whom","الذي/التي (مفعول)","واحد تاني / آخر","آخر / غير"]
+]});
