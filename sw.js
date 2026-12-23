@@ -1,4 +1,4 @@
-const C='cur-v87';
+const C='cur-v88';
 const FILES=[
 "gen.js",
 "icon-192.png",
@@ -18,6 +18,9 @@ const FILES=[
 "lesson109.js",
 "lesson11.js",
 "lesson110.js",
+"lesson111.js",
+"lesson112.js",
+"lesson113.js",
 "lesson12.js",
 "lesson13.js",
 "lesson14.js",
