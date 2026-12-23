@@ -1,4 +1,4 @@
-const C='cur-v84';
+const C='cur-v85';
 const FILES=[
 "gen.js",
 "icon-192.png",
@@ -6,6 +6,8 @@ const FILES=[
 "index.html",
 "lesson1.js",
 "lesson10.js",
+"lesson100.js",
+"lesson101.js",
 "lesson11.js",
 "lesson12.js",
 "lesson13.js",
@@ -101,6 +103,8 @@ const FILES=[
 "lesson95.js",
 "lesson96.js",
 "lesson97.js",
+"lesson98.js",
+"lesson99.js",
 "manifest.json"
 ];
 const AUDIO_CACHE='cur-audio-v1';

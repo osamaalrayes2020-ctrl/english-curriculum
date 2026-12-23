@@ -4,7 +4,7 @@ groups:[
  ["B2 صفات: النفي ١","صفات تنفي الصفة بادئة un.",[
   ["understanding","متفهم","She is an understanding teacher.","understanding"],
   ["undreamed","غير متخيل","It was wealth undreamed of.","undreamed"],
-  ["undressed","بلا ملابس","The child ran undressed.","undressed"],
+  ["undressed","بلا ملابس","The party was casual and everyone felt undressed.","undressed"],
   ["unenthusiastic","غير متحمس","He was unenthusiastic about the plan.","unenthusiastic"],
   ["uneven","غير مستوٍ / غير متكافئ","The ground is uneven.","uneven"],
   ["unfamiliar","غير مألوف","The street is unfamiliar to me.","unfamiliar"],
