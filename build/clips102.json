@@ -68,11 +68,11 @@
 "text": "cottage. <short pause> بيت ريفي صغير. <short pause> They rent a small cottage."
 },
 {
-"file": "w_cough",
+"file": "w_cough_b2",
 "text": "cough. <short pause> كحة. <short pause> He has a bad cough."
 },
 {
-"file": "w_counter",
+"file": "w_counter_b2",
 "text": "counter. <short pause> منضدة / عداد. <short pause> Pay at the counter."
 },
 {
@@ -196,7 +196,7 @@
 "text": "dandelion. <short pause> هندباء. <short pause> Dandelions grow everywhere."
 },
 {
-"file": "w_darling",
+"file": "w_darling_b2",
 "text": "darling. <short pause> حبيب / عزيز. <short pause> He called her darling."
 },
 {
@@ -224,7 +224,7 @@
 "text": "daytime. <short pause> نهار. <short pause> The streets are busy in the daytime."
 },
 {
-"file": "w_dear",
+"file": "w_dear_b2",
 "text": "dear. <short pause> عزيز. <short pause> Yes, my dear."
 },
 {
@@ -264,7 +264,7 @@
 "text": "deer. <short pause> غزال. <short pause> A deer ran across the road."
 },
 {
-"file": "w_defeat",
+"file": "w_defeat_b2",
 "text": "defeat. <short pause> هزيمة. <short pause> The defeat was painful."
 },
 {

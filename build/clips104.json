@@ -20,11 +20,11 @@
 "text": "emergence. <short pause> ظهور. <short pause> The emergence of new ideas takes time."
 },
 {
-"file": "w_employee",
+"file": "w_employee_b2",
 "text": "employee. <short pause> موظف. <short pause> The employee asked for leave."
 },
 {
-"file": "w_employer",
+"file": "w_employer_b2",
 "text": "employer. <short pause> صاحب العمل. <short pause> My employer is fair."
 },
 {
@@ -36,7 +36,7 @@
 "text": "endurance. <short pause> تحمل. <short pause> Running tests your endurance."
 },
 {
-"file": "w_energy",
+"file": "w_energy_b2",
 "text": "energy. <short pause> طاقة. <short pause> Solar energy is clean."
 },
 {
@@ -52,11 +52,11 @@
 "text": "entrepreneur. <short pause> رائد أعمال. <short pause> He is a young entrepreneur."
 },
 {
-"file": "w_environment",
+"file": "w_environment_b2",
 "text": "environment. <short pause> بيئة. <short pause> We must protect the environment."
 },
 {
-"file": "w_equal",
+"file": "w_equal_b2",
 "text": "equal. <short pause> نظير / مساوٍ. <short pause> He has no equal."
 },
 {
@@ -80,7 +80,7 @@
 "text": "estate. <short pause> عقار / ممتلكات. <short pause> The estate is for sale."
 },
 {
-"file": "w_estimate",
+"file": "w_estimate_b2",
 "text": "estimate. <short pause> تقدير. <short pause> Give me an estimate."
 },
 {
@@ -96,7 +96,7 @@
 "text": "evaluation. <short pause> تقييم. <short pause> The evaluation was positive."
 },
 {
-"file": "w_evil",
+"file": "w_evil_b2",
 "text": "evil. <short pause> شر. <short pause> He sees evil everywhere."
 },
 {
@@ -140,7 +140,7 @@
 "text": "execution. <short pause> تنفيذ / إعدام. <short pause> The execution of the plan was slow."
 },
 {
-"file": "w_executive",
+"file": "w_executive_b2",
 "text": "executive. <short pause> مسؤول تنفيذي. <short pause> She is a company executive."
 },
 {
@@ -172,7 +172,7 @@
 "text": "explorer. <short pause> مستكشف. <short pause> He is a famous explorer."
 },
 {
-"file": "w_explosive",
+"file": "w_explosive_b2",
 "text": "explosive. <short pause> مادة متفجرة. <short pause> The explosive was defused."
 },
 {
@@ -228,7 +228,7 @@
 "text": "fascination. <short pause> سحر / افتتان. <short pause> His fascination with space grew."
 },
 {
-"file": "w_fat",
+"file": "w_fat_b2",
 "text": "fat. <short pause> دهون. <short pause> Avoid too much fat."
 },
 {
@@ -248,7 +248,7 @@
 "text": "feedback. <short pause> ملاحظات. <short pause> Send me your feedback."
 },
 {
-"file": "w_female",
+"file": "w_female_b2",
 "text": "female. <short pause> أنثى. <short pause> The female of the species is smaller."
 },
 {
@@ -264,7 +264,7 @@
 "text": "fighting. <short pause> قتال. <short pause> The fighting stopped at dawn."
 },
 {
-"file": "w_finance",
+"file": "w_finance_b2",
 "text": "finance. <short pause> تمويل / مالية. <short pause> He studies finance."
 },
 {
@@ -296,7 +296,7 @@
 "text": "first person. <short pause> المتكلم. <short pause> The story is in the first person."
 },
 {
-"file": "w_fit",
+"file": "w_fit_b2",
 "text": "fit. <short pause> نوبة / ملاءمة. <short pause> He had a coughing fit."
 },
 {
@@ -304,7 +304,7 @@
 "text": "flame. <short pause> لهب. <short pause> The flame is blue."
 },
 {
-"file": "w_flash",
+"file": "w_flash_b2",
 "text": "flash. <short pause> وميض. <short pause> A flash of light woke me."
 },
 {

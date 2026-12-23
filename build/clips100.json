@@ -28,7 +28,7 @@
 "text": "blurt. <short pause> تفوّه بلا تفكير. <short pause> He blurted the secret out."
 },
 {
-"file": "w_bold",
+"file": "w_bold_b2",
 "text": "bold. <short pause> خط عريض / جرأة. <short pause> Print the title in bold."
 },
 {
@@ -68,7 +68,7 @@
 "text": "botany. <short pause> علم النبات. <short pause> He studies botany."
 },
 {
-"file": "w_bounce",
+"file": "w_bounce_b2",
 "text": "bounce. <short pause> ارتداد. <short pause> The ball has a good bounce."
 },
 {
@@ -100,7 +100,7 @@
 "text": "breakup. <short pause> انفصال. <short pause> Their breakup was hard."
 },
 {
-"file": "w_breed",
+"file": "w_breed_b2",
 "text": "breed. <short pause> سلالة. <short pause> This breed of dog is calm."
 },
 {
@@ -220,7 +220,7 @@
 "text": "carbon dioxide. <short pause> ثاني أكسيد الكربون. <short pause> Plants take in carbon dioxide."
 },
 {
-"file": "w_carbon_footprint",
+"file": "w_carbon_footprint_b2",
 "text": "carbon footprint. <short pause> البصمة الكربونية. <short pause> Flying raises your carbon footprint."
 },
 {
@@ -276,7 +276,7 @@
 "text": "cathedral. <short pause> كاتدرائية. <short pause> The cathedral is huge."
 },
 {
-"file": "w_cause",
+"file": "w_cause_b2",
 "text": "cause. <short pause> سبب / قضية. <short pause> What is the cause of the fire?"
 },
 {

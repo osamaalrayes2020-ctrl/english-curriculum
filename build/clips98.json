@@ -32,7 +32,7 @@
 "text": "tenderly. <short pause> بحنان. <short pause> She held his hand tenderly."
 },
 {
-"file": "w_that",
+"file": "w_that_b2",
 "text": "that. <short pause> بهذه الدرجة. <short pause> I did not know it was that easy."
 },
 {
@@ -52,11 +52,11 @@
 "text": "thoroughly. <short pause> تماما / بدقة. <short pause> Read it thoroughly."
 },
 {
-"file": "w_though",
+"file": "w_though_b2",
 "text": "though. <short pause> مع ذلك. <short pause> It is cheap, though it works well."
 },
 {
-"file": "w_tight",
+"file": "w_tight_b2",
 "text": "tight. <short pause> بإحكام. <short pause> Hold it tight."
 },
 {
@@ -80,15 +80,15 @@
 "text": "uncomfortably. <short pause> بشكل غير مريح. <short pause> The chair sits uncomfortably."
 },
 {
-"file": "w_underground",
+"file": "w_underground_b2",
 "text": "underground. <short pause> تحت الأرض. <short pause> They work underground."
 },
 {
-"file": "w_underneath",
+"file": "w_underneath_b2",
 "text": "underneath. <short pause> من تحت. <short pause> Look underneath the table."
 },
 {
-"file": "w_underwater",
+"file": "w_underwater_b2",
 "text": "underwater. <short pause> تحت الماء. <short pause> The boat is underwater."
 },
 {
@@ -116,11 +116,11 @@
 "text": "unthinkably. <short pause> بشكل لا يمكن تصوره. <short pause> It is unthinkably expensive."
 },
 {
-"file": "w_upright",
+"file": "w_upright_b2",
 "text": "upright. <short pause> منتصبا. <short pause> He sat upright."
 },
 {
-"file": "w_upside_down",
+"file": "w_upside_down_b2",
 "text": "upside down. <short pause> مقلوبا. <short pause> He turned the box upside down."
 },
 {
@@ -160,7 +160,7 @@
 "text": "wordlessly. <short pause> بلا كلام. <short pause> He nodded wordlessly."
 },
 {
-"file": "w_worst",
+"file": "w_worst_b2",
 "text": "worst. <short pause> الأسوأ. <short pause> He sings worst of all."
 },
 {
@@ -212,7 +212,7 @@
 "text": "adoption. <short pause> تبني. <short pause> The adoption was approved."
 },
 {
-"file": "w_advance",
+"file": "w_advance_b2",
 "text": "advance. <short pause> تقدم / مسبقا. <short pause> We paid in advance."
 },
 {
@@ -240,7 +240,7 @@
 "text": "aircrew. <short pause> طاقم الطائرة. <short pause> The aircrew welcomed us."
 },
 {
-"file": "w_alcoholic",
+"file": "w_alcoholic_b2",
 "text": "alcoholic. <short pause> مدمن كحول. <short pause> He is an alcoholic."
 },
 {

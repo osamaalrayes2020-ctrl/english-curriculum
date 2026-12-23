@@ -156,7 +156,7 @@
 "text": "dock. <short pause> رصيف. <short pause> The ship reached the dock."
 },
 {
-"file": "w_donation",
+"file": "w_donation_b2",
 "text": "donation. <short pause> تبرع. <short pause> Thank you for your donation."
 },
 {
@@ -188,7 +188,7 @@
 "text": "dose. <short pause> جرعة. <short pause> Take one dose daily."
 },
 {
-"file": "w_double",
+"file": "w_double_b2",
 "text": "double. <short pause> ضعف / شبيه. <short pause> He is the double of his brother."
 },
 {
@@ -200,7 +200,7 @@
 "text": "downfall. <short pause> سقوط / هلاك. <short pause> Pride caused his downfall."
 },
 {
-"file": "w_download",
+"file": "w_download_b2",
 "text": "download. <short pause> تنزيل. <short pause> The download finished."
 },
 {
