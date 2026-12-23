@@ -3,11 +3,21 @@ import json,re,sys,os
 def slug(s): return re.sub(r'^_|_$','',re.sub(r'[^a-z]+','_',s.lower()))
 
 def collisions(lid):
-    try:
-        d=json.load(open('/tmp/ec2/build/collisions.json'))
-        return set(s for _,s in d.get(str(lid),[]))
-    except Exception:
-        return set()
+    import glob
+    def slug2(x): return re.sub(r'^_|_$','',re.sub(r'[^a-z]+','_',x.lower()))
+    taken=set(open('/tmp/pre_audio.txt').read().split())
+    for f in sorted(glob.glob('/tmp/ec2/build/content/l*.json')):
+        o=json.load(open(f))
+        if o['id']>=lid: continue
+        for g in o['groups']:
+            for w in g['words']:
+                sl=slug2(w[0]); taken.add('w_'+sl); taken.add('w_'+sl+'_b2')
+    o=json.load(open('/tmp/ec2/build/content/l%d.json'%lid))
+    out=set()
+    for g in o['groups']:
+        for w in g['words']:
+            if 'w_'+slug2(w[0]) in taken: out.add(slug2(w[0]))
+    return out
 
 def build(path):
     o=json.load(open(path))

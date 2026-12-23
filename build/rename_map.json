@@ -124,5 +124,33 @@
   "w_grown_up.mp3": "w_grown_up_b2.mp3",
   "w_hang.mp3": "w_hang_b2.mp3",
   "w_harm.mp3": "w_harm_b2.mp3"
+ },
+ "106": {
+  "w_highlight.mp3": "w_highlight_b2.mp3",
+  "w_hug.mp3": "w_hug_b2.mp3",
+  "w_individual.mp3": "w_individual_b2.mp3",
+  "w_inside.mp3": "w_inside_b2.mp3"
+ },
+ "107": {
+  "w_intellectual.mp3": "w_intellectual_b2.mp3",
+  "w_jog.mp3": "w_jog_b2.mp3",
+  "w_joint.mp3": "w_joint_b2.mp3",
+  "w_jump.mp3": "w_jump_b2.mp3",
+  "w_last_minute.mp3": "w_last_minute_b2.mp3",
+  "w_leap.mp3": "w_leap_b2.mp3",
+  "w_living.mp3": "w_living_b2.mp3"
+ },
+ "108": {
+  "w_major.mp3": "w_major_b2.mp3",
+  "w_make.mp3": "w_make_b2.mp3",
+  "w_manual.mp3": "w_manual_b2.mp3",
+  "w_mass.mp3": "w_mass_b2.mp3",
+  "w_master.mp3": "w_master_b2.mp3",
+  "w_mean.mp3": "w_mean_b2.mp3",
+  "w_mill.mp3": "w_mill_b2.mp3",
+  "w_mine.mp3": "w_mine_b2.mp3",
+  "w_minister.mp3": "w_minister_b2.mp3",
+  "w_mix.mp3": "w_mix_b2.mp3",
+  "w_mixture.mp3": "w_mixture_b2.mp3"
  }
 }
