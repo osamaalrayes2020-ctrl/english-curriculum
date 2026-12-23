@@ -1,4 +1,4 @@
-const C='cur-v82';
+const C='cur-v83';
 const FILES=[
 "gen.js",
 "icon-192.png",
@@ -111,10 +111,17 @@ self.addEventListener('fetch',e=>{
  const u=new URL(e.request.url);
  if(u.origin!==location.origin)return;
  e.respondWith((async()=>{
+  const isAudio=u.pathname.indexOf('/audio/')>-1;
+  if(isAudio){
+   const ac=await caches.open(AUDIO_CACHE);
+   const hit=await ac.match(u.href);
+   if(hit)return hit;
+   const r=await fetch(new Request(u.href,{credentials:'same-origin'}));
+   if(r.ok&&r.status===200)await ac.put(u.href,r.clone());
+   return r;
+  }
   const hit=await caches.match(e.request);
   if(hit)return hit;
-  const r=await fetch(e.request);
-  if(r.ok&&u.pathname.indexOf('/audio/')>-1){const c=await caches.open(AUDIO_CACHE);c.put(e.request,r.clone())}
-  return r;
+  return fetch(e.request);
  })());
 });
