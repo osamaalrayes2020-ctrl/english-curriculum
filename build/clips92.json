@@ -20,7 +20,7 @@
 "text": "luxurious. <short pause> فاخر. <short pause> They stayed in a luxurious hotel."
 },
 {
-"file": "w_luxury",
+"file": "w_luxury_b2",
 "text": "luxury. <short pause> فخم / رفاهية. <short pause> It is a luxury car."
 },
 {
@@ -84,7 +84,7 @@
 "text": "moody. <short pause> متقلب المزاج. <short pause> He gets moody at night."
 },
 {
-"file": "w_moral",
+"file": "w_moral_b2",
 "text": "moral. <short pause> أخلاقي. <short pause> It is a moral question."
 },
 {
@@ -172,7 +172,7 @@
 "text": "obedient. <short pause> مطيع. <short pause> The dog is obedient."
 },
 {
-"file": "w_objective",
+"file": "w_objective_b2",
 "text": "objective. <short pause> موضوعي. <short pause> Try to be objective."
 },
 {
@@ -196,7 +196,7 @@
 "text": "optional. <short pause> اختياري. <short pause> The extra class is optional."
 },
 {
-"file": "w_oral",
+"file": "w_oral_b2",
 "text": "oral. <short pause> شفهي. <short pause> We had an oral exam."
 },
 {
@@ -208,7 +208,7 @@
 "text": "outrageous. <short pause> فاحش / صادم. <short pause> The price was outrageous."
 },
 {
-"file": "w_outside",
+"file": "w_outside_b2",
 "text": "outside. <short pause> خارجي. <short pause> The outside door is locked."
 },
 {
@@ -220,7 +220,7 @@
 "text": "overall. <short pause> إجمالي / عام. <short pause> The overall result is good."
 },
 {
-"file": "w_overseas",
+"file": "w_overseas_b2",
 "text": "overseas. <short pause> خارج البلاد. <short pause> He works overseas."
 },
 {
@@ -312,7 +312,7 @@
 "text": "potent. <short pause> قوي / فعال. <short pause> It is a potent medicine."
 },
 {
-"file": "w_potential",
+"file": "w_potential_b2",
 "text": "potential. <short pause> محتمل / كامن. <short pause> She is a potential leader."
 }
 ]

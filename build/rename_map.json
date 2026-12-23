@@ -1,0 +1,36 @@
+{
+ "91": {
+  "w_initial.mp3": "w_initial_b2.mp3",
+  "w_inside.mp3": "w_inside_b2.mp3",
+  "w_later.mp3": "w_later_b2.mp3",
+  "w_latter.mp3": "w_latter_b2.mp3"
+ },
+ "92": {
+  "w_luxury.mp3": "w_luxury_b2.mp3",
+  "w_moral.mp3": "w_moral_b2.mp3",
+  "w_objective.mp3": "w_objective_b2.mp3",
+  "w_oral.mp3": "w_oral_b2.mp3",
+  "w_outside.mp3": "w_outside_b2.mp3",
+  "w_overseas.mp3": "w_overseas_b2.mp3",
+  "w_potential.mp3": "w_potential_b2.mp3"
+ },
+ "93": {
+  "w_pretend.mp3": "w_pretend_b2.mp3",
+  "w_quit.mp3": "w_quit_b2.mp3",
+  "w_roast.mp3": "w_roast_b2.mp3"
+ },
+ "94": {
+  "w_slight.mp3": "w_slight_b2.mp3",
+  "w_sound.mp3": "w_sound_b2.mp3",
+  "w_standard.mp3": "w_standard_b2.mp3",
+  "w_state.mp3": "w_state_b2.mp3"
+ },
+ "95": {
+  "w_very.mp3": "w_very_b2.mp3",
+  "w_worldwide.mp3": "w_worldwide_b2.mp3"
+ },
+ "96": {
+  "w_fine.mp3": "w_fine_b2.mp3",
+  "w_flat.mp3": "w_flat_b2.mp3"
+ }
+}
