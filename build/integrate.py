@@ -14,14 +14,11 @@ def existing_files():
     m=re.search(r'const FILES=\[(.*?)\];',cur,re.S)
     return json.loads('['+m.group(1)+']') if m else []
 def write_sw(version,new=()):
-    have=set(existing_files())|set(audio_files())|set(root_files())|set(new)
-    missing=[f for f in new if not os.path.exists(os.path.join(ROOT,f))]
-    if missing: raise SystemExit('missing files: %s'%missing[:5])
-    files=sorted(have)
-    s="const C='%s';\nconst FILES=[\n"%version+",\n".join(json.dumps(f) for f in files)+"\n];\n"
+    files=sorted(root_files())
     cur=open(os.path.join(ROOT,'sw.js')).read()
+    head="const C='%s';\nconst FILES=[\n"%version+",\n".join(json.dumps(f) for f in files)+"\n];\n"
     i=cur.index("];\n")+3
-    open(os.path.join(ROOT,'sw.js'),'w').write(s+cur[i:])
+    open(os.path.join(ROOT,'sw.js'),'w').write(head+cur[i:])
     return len(files)
 def register(ids):
     p=os.path.join(ROOT,'index.html'); h=open(p).read()

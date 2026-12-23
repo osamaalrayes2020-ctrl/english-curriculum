@@ -1,4 +1,4 @@
-const C='cur-v83';
+const C='cur-v84';
 const FILES=[
 "gen.js",
 "icon-192.png",
