@@ -3,7 +3,7 @@ ROOT='/tmp/ec2'
 def root_files():
     out=[]
     for f in os.listdir(ROOT):
-        if f in ('.git','audio','build','.gitignore'): continue
+        if f in ('.git','audio','build','.gitignore','sw.js'): continue
         if os.path.isfile(os.path.join(ROOT,f)): out.append(f)
     return out
 def audio_files():
